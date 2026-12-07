@@ -5,6 +5,6 @@ Welcome to my PDAP project! The main theme of this project written and created b
 
 
 Start here:
-[part two](part_two.md)
+[Part Two](part_two.md)
 
-![image](image-canal.png)
+![image](image-cartoondp.png)
