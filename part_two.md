@@ -13,4 +13,4 @@ I chose two desire paths to compare one being near the Canal Building and the ot
 # Section three:
 Then the data was taken from Kobotoolbox and manually entered into Excel to get an overall view on the entire project data. I used in class excercises to learn about the contingency tables and the difference between observed and expected results when comparing multiple nodes. 
 
-![image](image-excelobs.png) ![image](image-excelexp.png)
+![image](image-excelob.png) ![image](image-excelexp.png)
