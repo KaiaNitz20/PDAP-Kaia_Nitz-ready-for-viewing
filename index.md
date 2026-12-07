@@ -5,3 +5,5 @@ Welcome to my PDAP project! The main theme of this project written and created b
 
 Start your journey:
 [part two](part_two)
+
+![image](image-canal.png)
