@@ -1,2 +1,7 @@
+# Part Three
 
-you are at part three u did it
+## Section One:
+
+## Section Two:
+
+## Section Three: 
