@@ -8,4 +8,4 @@ I decided to track the desire paths across Carleton University campus by compari
 # Section two: The Sites 
 I chose two desire paths to compare one being near the Canal Building and the other being near the Business building on Carleton University Campus. Both are close by to each other but give enough distance so they are seperate sites. Both paths were in busy locations and were used quite a lot in one hour including me using them myself. 
 
-![image] (image-canal.png)(image-bus.png)
+![image](image-canal.png) ![image](image-bus.png)
