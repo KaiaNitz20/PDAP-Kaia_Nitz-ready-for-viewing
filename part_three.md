@@ -4,7 +4,7 @@
 Based on my field observations as well as my data collection and analysis at both campus nodes at Carleton University, aesthetically pleasing planned pathways are not the most direct route. When a paved walkway forces us pedestrians to take a longer and more indirect path between high traffic campus nodes, students consistently cut across the grass, creating visible paths that prioritize efficiency over architectural design and planning. 
 
 ## Section Two: Data Collection Analysis through Chi Square & Degrees of Freedom
-- What the Numbers Show: Using a 2×2 contingency table comparing observed people against expected across both nodes, I calculated a Chi Square value of \(chi^2 = 12.74) with \(df = 1\) degree of freedom. At the standard significance level of \(p = 0.05\) (critical value = \(3.84\), this gives a p-value of \(p < 0.001\) (0.00036\)—meaning the result is highly statistically significant.
+- What the Numbers Show: Using a 2×2 contingency table comparing observed against expected across both nodes, I calculated a Chi Square value of \(chi^2 = 12.74) with \(df = 1\) degree of freedom. The Chi Square was 12.74 and anything above a 3.84 proves that this is not a coincidence. 
 - What This Means in Plain Words: Pedestrian path choice is not random. There is a strong, statistically proven relationship between the physical layout of the campus nodes and where students choose to walk.
 - Node Comparison: Comparing observed counts (\(23, 43, 56, 71\) against expected counts (\(13, 53, 66, 61\) reveals a clear divergence from random foot traffic, showing that students actively favor the shortcut whenever the planned walkway adds unnecessary distance.
 
