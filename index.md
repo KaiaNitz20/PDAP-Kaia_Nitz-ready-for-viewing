@@ -7,4 +7,4 @@ Welcome to my PDAP project! The main theme of this project written and created b
 Start here:
 [part two](part_two.md)
 
-![image](image_canal.png)
+![image](image-canal.png)
