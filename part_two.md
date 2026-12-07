@@ -11,6 +11,8 @@ I chose two desire paths to compare one being near the Canal Building and the ot
 ![image](image-canal.png) ![image](image-bus.png)
 
 # Section three:
-Then the data was taken from Kobotoolbox and manually entered into Excel to get an overall view on the entire project data. I used in class excercises to learn about the contingency tables and the difference between observed and expected results when comparing multiple nodes. 
+Then the data was taken from Kobotoolbox and manually entered into Excel to get an overall view on the entire project data. I used in class excercises to learn about the contingency tables and the difference between observed and expected results when comparing multiple nodes. Expectations on the right, Observations on the left. 
 
 ![image](image-excelob.png) ![image](image-excelexp.png)
+
+Next up: [Part Three](part_three.md)
