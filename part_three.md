@@ -8,4 +8,6 @@ Based on my field observations as well as my data collection and analysis at bot
 - What This Means in Plain Words: Pedestrian path choice is not random. There is a strong, statistically proven relationship between the physical layout of the campus nodes and where students choose to walk.
 - Node Comparison: Comparing observed counts (\23, 43, 56, 71\) against expected counts (\13, 53, 66, 61\) reveals a clear split from random traffic, showing that students actively favour the shortcut whenever the planned walkway adds unnecessary distance.
 
+![image](image-chis.png)
+
 ## Section Three: Digital Archaeological Takeaway 
